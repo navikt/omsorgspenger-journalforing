@@ -7,7 +7,7 @@ val ktorVersion = "3.6.2"
 val jsonassertVersion = "1.5.3"
 val orgJsonVersion = "20260814"
 val mockkVersion = "1.14.13"
-val openhtmltopdfVersion = "1.0.10"
+val openhtmltopdfVersion = "1.2.4"
 val verapdfVersion = "1.30.4"
 val okhttpVersion = "5.5.1"
 
@@ -39,8 +39,8 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp-jvm")
 
     // PDF
-    implementation("com.openhtmltopdf:openhtmltopdf-core:$openhtmltopdfVersion")
-    implementation("com.openhtmltopdf:openhtmltopdf-pdfbox:$openhtmltopdfVersion")
+    implementation("io.github.openhtmltopdf:openhtmltopdf-core:$openhtmltopdfVersion")
+    implementation("io.github.openhtmltopdf:openhtmltopdf-pdfbox:$openhtmltopdfVersion")
     testImplementation("org.verapdf:validation-model:$verapdfVersion")
 
     // Test
